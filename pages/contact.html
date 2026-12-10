@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact – Sucre &amp; Miel</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="../index.html">Sucre &amp; Miel</a>
+      <nav>
+        <ul class="menu">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="carte.html">La carte</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a class="actif" href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="titre-page">
+      <div class="container">
+        <h1>Contact</h1>
+        <p>Une question, une commande ? Écrivez-nous ou passez nous voir.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+
+        <form action="#" method="post">
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="vous@exemple.com" required>
+
+          <label for="sujet">Sujet</label>
+          <input type="text" id="sujet" name="sujet" placeholder="Commande, question...">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Votre message" required></textarea>
+
+          <button class="bouton" type="submit">Envoyer</button>
+        </form>
+
+        <aside>
+          <div class="carte-info">
+            <h2>Coordonnées</h2>
+            <p>Lot II A 12, Analakely, Antananarivo</p>
+            <p>Téléphone : 034 11 111 11</p>
+            <p>sucre-miel@exemple.mg</p>
+          </div>
+
+          <div class="carte-info">
+            <h2>Horaires</h2>
+            <p>Lundi – samedi : 7h30 – 18h30</p>
+            <p>Dimanche : 8h – 12h</p>
+          </div>
+
+          <img class="plan" src="../images/plan.jpg" alt="Plan de l'emplacement de la pâtisserie">
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Sucre &amp; Miel</p>
+      <p>Site fictif réalisé pour le projet 2 – HTML &amp; CSS</p>
+    </div>
+  </footer>
+</body>
+</html>
